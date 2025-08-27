@@ -41,7 +41,7 @@ function Test() {
       end: "top 20%",
       onEnter: () => animation.play(),
       //   once: true, // Only trigger once
-      markers: true,
+      // markers: true,
     });
 
     return () => {

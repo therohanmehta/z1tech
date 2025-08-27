@@ -18,7 +18,7 @@ export default function StickyFooter() {
         start: "top top",
         end: "bottom bottom",
         scrub: 1,
-        markers: true, // Remove this in production
+        // markers: true, // Remove this in production
       },
     });
 
